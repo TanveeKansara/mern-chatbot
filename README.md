@@ -1,4 +1,4 @@
-# MERN Chatbot 🤖
+# MERN Chatbot 
 
 A full-stack chatbot application built using MERN stack (MongoDB, Express, React, Node.js).
 
