@@ -1,3 +1,4 @@
+require("dotenv").config();
 const Chat = require("./models/Chat");
 const express = require("express");
 const cors = require("cors");
@@ -8,8 +9,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-mongoose.connect("mongodb://kansaratanvi2909_db_user:3o60nCLN2c8KXRxX@ac-odv5diz-shard-00-00.yns5g0d.mongodb.net:27017,ac-odv5diz-shard-00-01.yns5g0d.mongodb.net:27017,ac-odv5diz-shard-00-02.yns5g0d.mongodb.net:27017/chatbotDB?ssl=true&replicaSet=atlas-evx6c7-shard-0&authSource=admin&retryWrites=true&w=majority")
-  .then(() => console.log("MongoDB Connected ✅"))
+mongoose.connect(process.env.MONGO_URI)  .then(() => console.log("MongoDB Connected ✅"))
   .catch((err) => console.log(err));
 
 // Test route
